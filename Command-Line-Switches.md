@@ -4,12 +4,12 @@ Note: <i>CLI Switches override [[SuperGrate.xml]] settings.</i>
 
 To use a CLI switch, do the following:
 
-C:\>SuperGrate.exe -NameOfSetting:Value
+`C:\>SuperGrate.exe -NameOfSetting:Value`
 
 or:
 
-C:\>SuperGrate.exe -NameOfSetting:"Value"
+`C:\>SuperGrate.exe -NameOfSetting:"Value"`
 
 for example:
 
-C:\>SuperGrate.exe -HideBuiltInAccounts:"false"
+`C:\>SuperGrate.exe -HideBuiltInAccounts:"false"`
