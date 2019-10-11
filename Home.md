@@ -1,9 +1,9 @@
 <h1 align="center">
   <img height="25" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Images/supergrate.ico">
-  Super Grate
+  Super Grate Wiki
 </h1>
 <h3 align="center">
-  <a href="https://github.com/belowaverage-org/SuperGrate/releases">Download</a> | <a href="https://github.com/belowaverage-org/SuperGrate/">Source</a> | <a href="https://github.com/belowaverage-org/SuperGrate/issues">Issues</a>
+  <a href="https://github.com/belowaverage-org/SuperGrate/releases">Download</a> | <a href="https://github.com/belowaverage-org/SuperGrate/">Source Code</a> | <a href="https://github.com/belowaverage-org/SuperGrate/issues">Issues</a>
 </h3>
 <h1></h1>
 <p align="center">
