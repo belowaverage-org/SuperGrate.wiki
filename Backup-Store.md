@@ -1,4 +1,4 @@
-The backup <b>store</b><i> or just "store" when using Super Grate</i> is a directory on a share drive or local drive that "stores" the user profiles after they have been backed-up. Weather you performed a [[full migration]] or just a simple [[profile backup]], the data transferred is stored here.
+The backup <b>store</b><i> or just "store" when using Super Grate</i> is a directory on a share drive or local drive that "stores" the user profiles after they have been backed-up. Weather you performed a [[full migration]] or just a simple [[profile backup|Backing-up-a-User-Profile]], the data transferred is stored here.
 
 The file structure of the store is as follows:
 
