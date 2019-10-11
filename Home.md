@@ -11,8 +11,6 @@
   <img height="74" src="https://raw.githubusercontent.com/krisdb2009/documentation/master/images/supersweet.png">
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img height="80" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Images/supergrate.ico">
-  <br><br>
-  <img src="https://raw.githubusercontent.com/krisdb2009/documentation/master/images/supergrate.png">
   <h1></h1>
   <p>
     <b>Super Grate</b> is a tool part of the Super Suite that can perform remote execution of Microsoft's USMT (User State Migration Tool) on any domain joined PC, or local execution on any non-joined PC.
@@ -25,4 +23,3 @@
     <li>Unified Backup Store</li>
     <li>Works remotely over a network</li>
   </ul>
-  <h2>Configuration</h2>
