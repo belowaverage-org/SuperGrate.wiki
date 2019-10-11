@@ -1,8 +1,28 @@
-Super Grate is a tool part of the Super Suite that can perform remote execution of Microsoft's USMT (User State Migration Tool) on any domain joined PC, or local execution on any non-joined PC.
-
-Features
-Simple GUI
-Configurable
-Works on Domain Joined and Non-Joined PCs
-Unified Backup Store
-Works remotely over a network
+<h1 align="center">
+  <img height="25" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Images/supergrate.ico">
+  Super Grate
+</h1>
+<h3 align="center">
+  <a href="https://github.com/belowaverage-org/SuperGrate/releases">Download</a> | <a href="https://github.com/belowaverage-org/SuperGrate/wiki">Documentation</a> | <a href="https://github.com/belowaverage-org/SuperGrate/issues">Issues</a>
+</h3>
+<h1></h1>
+<p align="center">
+  <br>
+  <img height="74" src="https://raw.githubusercontent.com/krisdb2009/documentation/master/images/supersweet.png">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="80" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Images/supergrate.ico">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/krisdb2009/documentation/master/images/supergrate.png">
+  <h1></h1>
+  <p>
+    <b>Super Grate</b> is a tool part of the Super Suite that can perform remote execution of Microsoft's USMT (User State Migration Tool) on any domain joined PC, or local execution on any non-joined PC.
+  </p>
+  <h2>Features</h2>
+  <ul>
+    <li>Simple GUI</li>
+    <li>Configurable</li>
+    <li>Works on Domain Joined and Non-Joined PCs</li>
+    <li>Unified Backup Store</li>
+    <li>Works remotely over a network</li>
+  </ul>
+  <h2>Configuration</h2>
