@@ -1,4 +1,4 @@
-Backing up a user profile using Super Grate is "Super Easy".
+<b>Backing up a user profile</b> using Super Grate is "Super Easy".
 
 1. Enter the computer's host-name in the "Source Computer" text box.
 2. (Optional) Enter a destination computer in the "Destination Computer" text box to perform a [[Full Migration]].
