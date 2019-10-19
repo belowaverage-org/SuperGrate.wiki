@@ -13,3 +13,5 @@ or:
 for example:
 
 `C:\>SuperGrate.exe -HideBuiltInAccounts:"false"`
+
+For a list of settings, see: [[SuperGrate.xml]]
