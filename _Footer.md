@@ -1,5 +1,5 @@
 <p align="left">
-<img height="40" src="https://raw.githubusercontent.com/krisdb2009/documentation/master/images/supersweet.png">
+<img height="57" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrateInstaller/header.bmp">
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Images/supergrate.ico">
+  <img height="57" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Images/supergrate.ico">
 </p>
