@@ -6,4 +6,4 @@
 4. Select the Users you would like to back up.
 5. Press "Start".
 
-<img src="">
+<img src="https://raw.githubusercontent.com/krisdb2009/documentation/master/supergrate/Annotation%202019-12-29%20110927.png">
