@@ -7,3 +7,6 @@
 5. Press "Start".
 
 <img src="">
+
+<br><br>
+<img height="57" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrateInstaller/header.bmp">
