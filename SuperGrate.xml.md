@@ -13,8 +13,8 @@ Below is an example of the SuperGrate.xml file:
   <!--The UNC or Direct path to the USMT Migration Store (E.g: \\ba-share\s$ or .\STORE)-->
   <MigrationStorePath>.\STORE</MigrationStorePath>
   <!--ScanState.exe & LoadState.exe CLI Parameters. See: https://docs.microsoft.com/en-us/windows/deployment/usmt/usmt-command-line-syntax -->
-  <ScanStateParameters>/config:Config_SettingsOnly.xml /i:MigUser.xml /r:3 /o</ScanStateParameters>
-  <LoadStateParameters>/config:Config_SettingsOnly.xml /i:MigUser.xml /r:3</LoadStateParameters>
+  <ScanStateParameters>/config:Config_SettingsOnly.xml /i:MigUser.xml /c /r:3 /o</ScanStateParameters>
+  <LoadStateParameters>/config:Config_SettingsOnly.xml /i:MigUser.xml /c /r:3 /lac /lae</LoadStateParameters>
   <!--Delete the user from the migration store after a restore? (store to destination)-->
   <AutoDeleteFromStore>false</AutoDeleteFromStore>
   <!--Delete the user from the source computer after a backup? (source to store)-->
@@ -25,5 +25,8 @@ Below is an example of the SuperGrate.xml file:
   <HideUnknownSIDs>false</HideUnknownSIDs>
   <!--Write log to disk on exit. (Leave blank to disable) (E.g: \\ba-share\s$\Logs or .\Logs)-->
   <DumpLogHereOnExit></DumpLogHereOnExit>
+  <!--List of columns to display for the Source or Store users.-->
+  <ULSourceColumns>0,3,9</ULSourceColumns>
+  <ULStoreColumns>0,1,5,6,4</ULStoreColumns>
 </SuperGrate>
 ```
