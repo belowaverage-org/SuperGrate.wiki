@@ -3,9 +3,13 @@ The backup <b>store</b><i> or just "store" when using Super Grate</i> is a direc
 The file structure of the store is as follows:
 
 * Base Folder (Specified in the [[SuperGrate.xml]] or Settings Menu)
-    * User Profile SID Folder (Secure Identifier)
-        * NTACCOUNT: A file containing the username contained in the MIG file.
-        * USMT.MIG: A single file containing the backed-up profile.
+    * User Profile GUID Folder (Generic GUID)
+        * data: A single file containing the backed-up profile.
+        * importedby: A file containing the name of the user who imported the user profile.
+        * importedon: A file containing the date of when the profile was imported in [windows file time](https://docs.microsoft.com/en-us/dotnet/api/system.datetimeoffset.tofiletime?view=netframework-4.8).
+        * ntaccount: A file containing the name of the user profile that was imported.
+        * sid: A file containing the [SID](https://en.wikipedia.org/wiki/Security_Identifier) of the user profile that was imported.
+        * source: A file containing the name of the source computer the profile originated from.
 
 An example of the above may look like this below:
 
