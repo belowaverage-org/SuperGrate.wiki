@@ -1,25 +1,4 @@
-<h1 align="center">
-  <img height="25" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Resources/supergrate.ico">
-  Super Grate Wiki
-</h1>
-<h3 align="center">
-  <a href="https://github.com/belowaverage-org/SuperGrate/releases">Download</a> | <a href="https://github.com/belowaverage-org/SuperGrate/">Source Code</a> | <a href="https://github.com/belowaverage-org/SuperGrate/issues">Issues</a>
-</h3>
-<h1></h1>
-<p align="center">
-  <br>
-  <img height="74" src="https://raw.githubusercontent.com/krisdb2009/documentation/master/images/supersweet.png">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="80" src="https://raw.githubusercontent.com/belowaverage-org/SuperGrate/master/SuperGrate/Resources/supergrate.ico">
-  <h1></h1>
-  <p>
-    <b>Super Grate</b> is a tool part of the Super Suite that can perform remote execution of Microsoft's USMT (User State Migration Tool) on any domain joined PC, or local execution on any non-joined PC.
-  </p>
-  <h2>Features</h2>
-  <ul>
-    <li>Simple GUI</li>
-    <li>Configurable</li>
-    <li>Works on Domain Joined and Non-Joined PCs</li>
-    <li>Unified Backup Store</li>
-    <li>Works remotely over a network</li>
-  </ul>
+# Super Grate Wiki
+### The Super Grate Wiki has moved to here: [wiki.belowaverage.org](https://wiki.belowaverage.org/software/supersuite/supergrate)
+
+*It can also be found [here](https://github.com/belowaverage-org/Wiki/blob/master/software/supersuite/supergrate.md)*
