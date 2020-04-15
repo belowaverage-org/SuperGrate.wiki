@@ -1,1 +1,0 @@
-<img src="https://raw.githubusercontent.com/krisdb2009/documentation/master/supergrate/Super%20Grate%20Migration%20Process.svg">
